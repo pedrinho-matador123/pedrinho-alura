@@ -1,0 +1,121 @@
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;700&family=Merriweather:wght@300;700&display=swap');
+
+:root {
+    --dourado: #c9a227;
+    --preto: #1a1a1a;
+    --bege: #f5f3e7;
+}
+
+body {
+    font-size: 1rem;
+    font-family: 'Merriweather', serif;
+    background-color: var(--bege);
+    color: var(--preto);
+    margin: 0;
+    padding: 0;
+}
+
+header {
+    background-color: var(--preto);
+    color: var(--dourado);
+}
+
+.logo-text {
+    font-family: 'Playfair Display', serif;
+    font-size: 2rem;
+    font-weight: bold;
+    color: var(--dourado);
+}
+
+.nav-link {
+    color: var(--dourado);
+    font-weight: 600;
+}
+.nav-link:hover {
+    color: white;
+}
+
+.inicio-fundo {
+    background-color: var(--preto);
+    border-radius: 20px;
+    padding: 80px 20px;
+    color: var(--dourado);
+}
+
+.conteudo-inicio h2 {
+    font-family: 'Playfair Display', serif;
+    text-shadow: -3px 3px var(--dourado);
+}
+
+.botao-inicio {
+    background-color: var(--dourado);
+    color: var(--preto);
+    border-radius: 30px;
+    border: none;
+    width: 14em;
+    height: 3em;
+    margin-top: 1rem;
+}
+.botao-inicio:hover {
+    background-color: #e6c64d;
+}
+
+h2 {
+    font-family: 'Playfair Display', serif;
+    font-size: 2.5em;
+    font-style: normal;
+    color: var(--preto);
+}
+
+#contato {
+    background-color: var(--dourado);
+    color: var(--preto);
+    padding: 4rem 0;
+}
+
+.formulario {
+    background-color: #ffffff;
+    padding: 2rem;
+    border-radius: 10px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    font-weight: bold;
+}
+
+.formulario button {
+    background-color: var(--preto);
+    border: none;
+    color: var(--dourado);
+    font-weight: bold;
+}
+
+.form-control {
+    background-color: #f8f8f8;
+}
+
+footer {
+    background-color: var(--preto);
+    color: var(--dourado);
+}
+
+.menu-acessibilidade {
+    position: fixed;
+    top: 2rem;
+    right: 20px;
+    z-index: 1000;
+}
+.rotacao-botao {
+    transform: rotate(-90deg);
+    transform-origin: right center;
+}
+
+.opcoes-acessibilidade {
+    margin-top: 10px;
+    display: flex;
+    flex-direction: column;
+}
+.opcoes-acessibilidade button {
+    margin-bottom: 5px;
+}
+.apresenta-lista {
+    display: none;
+}
